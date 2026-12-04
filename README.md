@@ -44,4 +44,4 @@ El sitio está desplegado en Vercel y conectado a este repositorio, así que cad
 
 - Correo: Alejandrabp2022@gmail.com
 - LinkedIn: [Nury Alejandra Blanco](https://www.linkedin.com/in/nury-alejandra-blanco-palomino-8428b0226)
-- GitHub: [AlejandraWhite](https://github.com/AlejandraWhite)# Innovix-portafolio
+- GitHub: [AlejandraWhite](https://github.com/AlejandraWhite)
